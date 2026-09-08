@@ -6,7 +6,7 @@ Learning outcomes are assessed individually in the following components: test [T
 
 The final grade will be the best grade obtained through the following formula:
 
-* 40% [T] + 60% [E+P]
+* 25% [T] + 75% [E+P]
 
 Details for each assessment component:
 
